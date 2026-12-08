@@ -1,45 +1,26 @@
-# Willkommen auf meinem GitHub-Profil! 👋
+# Meine Projekte
 
-Hallo! Ich bin Duncan und befinde mich derzeit in einer **Umschulung zum Fachinformatiker für Anwendungsentwicklung**. 🚀 Ich bin leidenschaftlich daran interessiert, die Welt der Softwareentwicklung zu erkunden, und arbeite kontinuierlich daran, meine Fähigkeiten in verschiedenen Technologien zu erweitern. Meine Arbeiten, die ich über die Jahre hinweg entwickle, findest du in diesem Repository.
+Sammlung früher Übungsprojekte aus meiner Umschulung zum Fachinformatiker für Anwendungsentwicklung. Die eigenständigen Programme zeigen verschiedene Ansätze für Konsolenoberflächen, grafische Oberflächen und lokale Datenhaltung. Weitere Projekte finden sich auf meinem [GitHub-Profil](https://github.com/Voyeger12).
 
-## 🚀 Über mich
+## Beispiele im Repository
 
-Seit meiner Umschulung habe ich bereits viele Grundlagen der IT und Softwareentwicklung erlernt. Obwohl ich noch in den ersten Monaten meiner Ausbildung bin, konnte ich bereits eine Vielzahl von **webtechnologischen Projekten** umsetzen, wie zum Beispiel **Frontend-Entwicklung** mit **HTML**, **CSS**, **JavaScript** und ersten **Backend-Erfahrungen**. 🖥️
+| Beispiel | Umsetzung | Zusätzliche Abhängigkeit |
+| --- | --- | --- |
+| [Nachrichtenplattform](news.py) | Konsolenprogramm mit lokaler SQLite-Datenbank | `pwinput` |
+| [CSV-Nachrichtenplattform](Content_Plattform_Branch_2.0.py) | Konsolenoberfläche mit Artikeln aus [`data.csv`](data.csv) | `colorama` |
+| [RPG-Inventar](Inventar%20Manager%20Final.py) | Desktop-Oberfläche für Gegenstände und einen lokalen Spielstand | Tkinter und `customtkinter` |
+| [Tetris-Übung](tetris.py) | Grafik, Tastatureingabe und Spiellogik mit Pygame | `pygame` |
+| [Statische Webseite](Meine%20website%20Final%20Github.html) | Eigenständige HTML-Seite | Browser |
 
-Ich habe mich auch intensiv mit **Python** auseinandergesetzt und arbeite an kleinen Projekten, um meine Kenntnisse in dieser vielseitigen Programmiersprache zu vertiefen. 🐍
+## Lokal starten
 
-**Was du hier findest:**
+Die Python-Beispiele werden einzeln aus dem Repository-Ordner gestartet. Für die CSV-Nachrichtenplattform mit Python 3 und einer virtuellen Umgebung ausführen.
 
-- **Projekte und Code**: Alle kleineren und größeren Projekte, an denen ich im Rahmen meiner Ausbildung und in meiner Freizeit gearbeitet habe, findest du hier.
-- **Portfolio**: Hier dokumentiere ich meine Fortschritte und lerne, wie ich meine Fähigkeiten stetig verbessern kann.
-- **Zukünftige Entwicklungen**: Langfristige Projekte, die tiefergehende Strukturen oder Frameworks benötigen, werden in separaten Repositories geführt.
+```bash
+python -m pip install colorama
+python Content_Plattform_Branch_2.0.py
+```
 
-Ich freue mich darauf, meine Programmierkenntnisse weiter auszubauen und immer komplexere Projekte zu realisieren. 🚀
+Die HTML-Datei lässt sich direkt im Browser öffnen. Die Beispiele enthalten keine gemeinsame Build-Konfiguration oder automatisierte Testsuite.
 
-## 💼 Praktikum und Berufserfahrung
-
-Aktuell suche ich auch nach **Praktikumsmöglichkeiten**, um noch mehr **praktische Erfahrungen** zu sammeln und mein Wissen aus der Theorie in der Praxis anzuwenden. Falls du oder dein Unternehmen auf der Suche nach einem motivierten Praktikanten im Bereich **Anwendungsentwicklung** bist, freue ich mich über eine Nachricht!
-
-## 🛠️ Technologien, mit denen ich arbeite:
-
-- **HTML5** 🌐
-- **CSS3** 🎨
-- **JavaScript** 💻
-- **Node.js** 🖥️
-- **Git & GitHub** 🧑‍💻
-- **MySQL** 💾
-- **Python** 🐍
-
-## 📂 Repository-Struktur
-
-Dieses Repository wird hauptsächlich alle meine Arbeiten enthalten, die ich im Rahmen meiner **Ausbildung** sowie durch **persönliche Projekte** erstellt habe. Bei größeren, langfristigen Projekten werde ich separate Repositories anlegen, um diese besser zu organisieren und den Überblick zu behalten.
-
-## 📬 Kontakt
-
-Du kannst mich gerne über GitHub kontaktieren oder eine Nachricht auf LinkedIn hinterlassen: https://www.linkedin.com/in/duncan-lohmann-a95378255/
-
-Danke, dass du vorbeischaust! 😊
-
----
-
-# Ich freue mich auf den Austausch und darauf, zu wachsen!
+[Lizenzdatei (CC0 1.0)](LICENSE)
